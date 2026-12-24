@@ -34,5 +34,5 @@ This release must not be described as all planned features complete while those 
 
 Authenticate using your own Firebase CLI session. Run `node build.cjs`, then `firebase deploy --only firestore:rules,storage,hosting --project lifepilot-raj-2026` after Storage setup. Never commit CLI credentials, service-account JSON, email provider secrets or real passwords.
 
-Firebase browser configuration is public project metadata; access control is enforced by Firebase Authentication and the deployed database/storage rules.
+Firebase browser configuration is public project metadata; access control is enforced by Firebase Authentication and the deployed database/storage rules..
 
